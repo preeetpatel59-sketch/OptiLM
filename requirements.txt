@@ -1,0 +1,13 @@
+torch
+transformers
+numpy
+pandas
+matplotlib
+huggingface-hub
+tokenizers
+langchain-core
+peft
+bitsandbytes
+accelerate
+gdown
+ipython

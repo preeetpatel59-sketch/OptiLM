@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+.DS_Store
+work/
+submissions/
+*.pt
+*.pth
+*.safetensors
+*.parquet
